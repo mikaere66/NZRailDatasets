@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="filter_by_headers">
+        <item>@string/prop_material</item>
+        <item>@string/prop_bridge_type</item>
+        <!-- Electric -->
+        <item>@string/prop_line_abbrev</item>
+        <item>@string/prop_line_section</item>
+        <item>@string/prop_type</item>
+        <item>@string/prop_line_name</item>
+        <!-- RailNetwork -->
+        <item>@string/prop_location</item>
+    </string-array>
+
+    <string-array name="line_code_sort_by">
+        <item>Line Code</item>
+        <item>Abbrev</item>
+    </string-array>
+
+    <integer-array name="settings_num_results">
+        <item>100</item>
+        <item>200</item>
+        <item>500</item>
+    </integer-array>
+
+</resources>

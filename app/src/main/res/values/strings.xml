@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_icon_desc">App icon</string>
+
+    <string name="app_name">NZ Rail Datasets</string>
+    <string name="app_alias">NZ Rail Dataset</string>
+    <plurals name="app_alias">
+        <item quantity="one">@string/app_alias</item>
+        <item quantity="other">@string/app_name</item>
+    </plurals>
+    <!-- Refer FeatureListScreen -->
+    <string name="app_alias_filtered">NZ Rail Dataset (Filtered)</string>
+
+    <string name="back_button_desc">Back</string>
+
+    <string name="bottom_sheet_dismiss_desc">Dismiss</string>
+
+    <string name="common_description"><![CDATA[<B>Description</B>: %s]]></string>
+
+    <string name="dataset_icon_desc">Dataset icon</string>
+    <string name="dataset_invalid">Request invalid</string>
+    <string name="dataset_list_item_desc"><![CDATA[Data: <B>%s</B>]]></string>
+    <string name="dataset_list_item"><![CDATA[Data: <B>%s</B> (%s)]]></string>
+    <string name="dataset_not_found_message"><![CDATA[<B>%s</B>
+        dataset not found</B>]]></string>
+    <string name="dataset_subtitle">%s (%s)</string>
+    <string name="dataset_subtitle_filtered">%s (%s/%s)</string>
+
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_close">Close</string>
+    <string name="dialog_confirm">OK</string>
+
+    <string name="download_done">[ End of List ]</string>
+    <string name="download_more">Download more</string>
+
+    <!-- Format used by iterator -->
+    <string name="feature_format"><![CDATA[<B>%1$s</B>: %2$s]]></string>
+    <!-- Formatted with comma(s) -->
+    <string name="feature_kilometre">km</string>
+    <string name="feature_line_section"><![CDATA[<B>Line</B>: %s]]></string>
+    <string name="feature_shape_area"><![CDATA[<B>Area</B>:
+        %s m<SUP><SMALL>2</SMALL></SUP>]]></string>
+    <string name="feature_start_off"><![CDATA[<B>KR Startoff</B>: %s km]]></string>
+
+    <string name="filter_header_text"><![CDATA[Filter list by <B>%s</B>]]></string>
+    <string name="filter_show_all">Show all Items</string>
+
+    <string name="line_code_sort_by">Sort by:</string>
+
+    <string name="loading_failed">Failed to load</string>
+    <string name="loading_from_cloud">Downloading &#8230;</string>
+    <string name="loading_from_file">Loading file &#8230;</string>
+    <string name="loading_retry">Retry</string>
+
+    <string name="map_snippet_culvert">%1$s: %2$s</string>
+    <string name="map_snippet_diameter">Diameter: %1$s</string>
+    <string name="map_snippet_km_post">KM Post: %1$s</string>
+    <string name="map_snippet_length">Length: %1$s</string>
+
+    <string name="menu_dataset_desc">Dataset full Description</string>
+    <string name="menu_filter_by">Filter list By &#8230;</string>
+    <string name="menu_line_codes">Line Code Lookup</string>
+    <string name="menu_map_filtered">View filtered on Map</string>
+    <string name="menu_reset_settings">Restore app Defaults</string>
+    <string name="menu_toggle_desc">Toggle menu</string>
+    <string name="menu_update_list">Update list from Cloud</string>
+    <string name="menu_zoom_both">Zoom New Zealand</string>
+    <plurals name="menu_zoom_markers">
+        <item quantity="one">Zoom current Marker</item>
+        <item quantity="other">Zoom current Markers</item>
+    </plurals>
+    <string name="menu_zoom_north">Zoom North Island</string>
+    <plurals name="menu_zoom_polygons">
+        <item quantity="one">Zoom current Polygon</item>
+        <item quantity="other">Zoom current Polygons</item>
+    </plurals>
+    <plurals name="menu_zoom_polylines">
+        <item quantity="one">Zoom current Polyline</item>
+        <item quantity="other">Zoom current Polylines</item>
+    </plurals>
+    <string name="menu_zoom_south">Zoom South Island</string>
+
+    <string name="settings_reset_message"><![CDATA[This action
+        will reset <B>all</B> current settings (including
+        filters) to the app default values]]></string>
+
+    <string name="snack_bar_action_got_it">Got It</string>
+    <string name="snack_bar_long_press_for_descr">Long
+        press for Full description</string>
+
+    <string name="text_undefined">Undefined</string>
+
+</resources>

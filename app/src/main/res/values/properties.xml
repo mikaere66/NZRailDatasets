@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- <string name="prop_"></string> -->
+
+    <!-- Common -->
+    <string name="prop_shape_area">Shape Area</string>
+    <string name="prop_shape_length">Shape Length</string>
+
+    <!-- [Culvert]s -->
+    <string name="prop_kr_start_off">KR Start Off</string>
+    <string name="prop_material">Material</string>
+    <string name="prop_form">Form</string>
+    <string name="prop_width">Width</string>
+    <string name="prop_depth">Depth</string>
+    <string name="prop_height">Height</string>
+    <string name="prop_diameter">Diameter</string>
+    <string name="prop_object_id">Object ID</string>
+    <string name="prop_multi">Multi</string>
+    <string name="prop_asset_num">Asset Num</string>
+
+    <!-- [Bridge]s -->
+    <string name="prop_bridge_num">Bridge Num</string>
+    <string name="prop_line_name">Line Name</string>
+    <string name="prop_bridge_name">Bridge Name</string>
+    <string name="prop_bridge_type">Bridge Type</string>
+    <string name="prop_id_maximo">ID Maximo</string>
+    <string name="prop_tla_name">TLA Name</string>
+    <string name="prop_latitude">Latitude</string>
+    <string name="prop_longitude">Longitude</string>
+    <string name="prop_global_id">Global ID</string>
+
+    <!-- [Electric] -->
+    <string name="prop_location">Location</string>
+    <string name="prop_reference">Reference</string>
+
+    <!-- [KmPost]s -->
+    <string name="prop_km">Kilometre</string>
+    <string name="prop_line">Line</string>
+    <string name="prop_km_post">KM Post Name</string>
+    <string name="prop_line_code">Line Code</string>
+    <string name="prop_line_abbrev">Line Abbrev</string>
+    <string name="prop_needs_check">Needs Check</string>
+
+    <!-- [LandHolding]s -->
+    <string name="prop_nearest_stn">Nearest Station</string>
+    <string name="prop_line_section">Line Section</string>
+    <string name="prop_accuracy">Accuracy</string>
+    <string name="prop_area">Area</string>
+
+    <!-- [TrackCentre] -->
+    <string name="prop_track_info">Track Info</string>
+    <string name="prop_type">Type</string>
+    <string name="prop_comments">Comments</string>
+
+    <!-- [Tunnel]s -->
+    <string name="prop_tunnel_num">Tunnel Number</string>
+    <string name="prop_tunnel_name">Tunnel Name</string>
+
+    <!-- [RailNetwork] : (Nothing New) -->
+
+    <!-- [Location]s -->
+    <string name="prop_name">Location Name</string>
+    <string name="prop_km_ref">KM Reference</string>
+    <string name="prop_status">Status</string>
+    <string name="prop_point_x">Point X</string>
+    <string name="prop_point_y">Point Y</string>
+    <string name="prop_priority">Priority</string>
+
+</resources>
