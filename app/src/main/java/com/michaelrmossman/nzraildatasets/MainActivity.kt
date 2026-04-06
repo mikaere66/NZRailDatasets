@@ -25,7 +25,7 @@ class MainActivity: ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         /* Must come before enableEdgeToEdge() */
-        installSplashScreen() // TODO
+        installSplashScreen()
 
         enableEdgeToEdge()
         setContent {

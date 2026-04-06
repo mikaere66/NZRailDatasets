@@ -20,7 +20,7 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import com.michaelrmossman.nzraildatasets.navigation.CurrentScreen
-import com.michaelrmossman.nzraildatasets.ui.datasets.DatasetDetailsScreen
+import com.michaelrmossman.nzraildatasets.ui.datasets.DataSetDetailsScreen
 import com.michaelrmossman.nzraildatasets.ui.datasets.DataSetListScreen
 import com.michaelrmossman.nzraildatasets.ui.datasets.DataSetViewModel
 import com.michaelrmossman.nzraildatasets.ui.features.FeatureDetailsScreen
@@ -71,7 +71,7 @@ fun DatasetsApp(
             }
 
             entry<CurrentScreen.DatasetDetails> { currentScreen ->
-                DatasetDetailsScreen(
+                DataSetDetailsScreen(
                     dataset = currentScreen.dataset,
                     datasetViewModel = viewModel(
                         factory = DataSetViewModel.Factory(

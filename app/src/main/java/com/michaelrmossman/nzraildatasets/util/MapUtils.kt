@@ -37,9 +37,6 @@ object MapUtils {
         )
     }
 
-//    private val polygonColors = randomlyGeneratedColors(
-//        alpha = MAP_POLYGON_FILL_ALPHA
-//    ) // TODO
     val polygonContent: (
         @Composable (
             List<List<List<LatLng>>>, Feature,
@@ -48,11 +45,6 @@ object MapUtils {
     ) = { coords, feature, onClick, polyType, single ->
         MapPolygon(
             color = Color(0x330000FF),
-//            (
-//            polygonColors[
-//                feature.properties.objectId
-//            ]
-//            ),
             coordsList = coords,
             onClickPolygon = { polygon ->
                 onClick(feature, polygon)
