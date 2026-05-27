@@ -106,8 +106,8 @@ class DataSetViewModel(
             val callback: (UrlResponse) -> Unit = { response ->
                 val collection = response.collection
                 when (val resultCode = response.responseCode) {
-                    200 -> when (collection) {
-                        null -> updateEmptyDataSet()
+                    200 -> when (collection?.features.isNullOrEmpty()) {
+                        true -> updateEmptyDataSet()
                         else -> updateDataSetList(
                             dataset = dataset,
                             features = collection.features,
@@ -155,8 +155,10 @@ class DataSetViewModel(
             val callback: (UrlResponse) -> Unit = { response ->
                 val collection = response.collection
                 when (val resultCode = response.responseCode) {
-                    200 -> when (collection) {
-                        null -> updateEmptyDataSet()
+                    /* This check for isNullOrEmpty() is meant to be a temporary
+                       "fix" since the server started returning empty coords */
+                    200 -> when (collection?.features.isNullOrEmpty()) {
+                        true -> updateEmptyDataSet()
                         else -> updateFeature(
                             feature = collection.features.first(),
                             singleMap = singleMap
@@ -201,8 +203,8 @@ class DataSetViewModel(
         val callback: (UrlResponse) -> Unit = { response ->
             val collection = response.collection
             when (val resultCode = response.responseCode) {
-                200 -> when (collection) {
-                    null -> updateEmptyDataSet()
+                200 -> when (collection?.features.isNullOrEmpty()) {
+                    true -> updateEmptyDataSet()
                     else -> updateDataSetGeo(
                         features = collection.features,
                         startFrom = startFrom
@@ -418,7 +420,7 @@ class DataSetViewModel(
         private val dataset: DataSetEntity? = null,
         private val listState: DataSetListState? = null
     ) : ViewModelProvider.Factory {
-        val application = NZRDataSetsApplication.Companion.instance
+        val application = NZRDataSetsApplication.instance
         val datasetRepository = application.container.datasetRepository
         val networkRepository = application.container.networkRepository
         val settingRepository = application.container.settingRepository
